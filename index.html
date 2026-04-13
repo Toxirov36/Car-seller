@@ -1,0 +1,137 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body class="font-sans antialiased text-gray-900 bg-white">
+
+    <header class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+        <div class="flex items-center">
+            <div class="w-12 h-12 bg-red-600 flex items-center justify-center rounded-sm">
+                <div class="border-2 border-white w-8 h-8 relative flex items-center justify-center">
+                    <div class="absolute w-full h-[2px] bg-white rotate-45"></div>
+                    <div class="absolute w-full h-[2px] bg-white -rotate-45"></div>
+                </div>
+            </div>
+        </div>
+
+        <nav class="hidden lg:flex space-x-6 text-sm font-medium text-gray-700">
+            <a href="#" class="hover:text-red-600 transition">О нас</a>
+            <a href="#" class="hover:text-red-600 transition">Услуги</a>
+            <a href="#" class="hover:text-red-600 transition">Как купить</a>
+            <a href="#" class="hover:text-red-600 transition">Преимущества</a>
+            <a href="#" class="hover:text-red-600 transition">Отзывы</a>
+            <a href="#" class="hover:text-red-600 transition">Контакты</a>
+        </nav>
+
+        <div class="flex items-center space-x-4">
+            <div class="flex space-x-2 text-xl">
+                <a href="#"><i class="fab fa-telegram hover:text-blue-500"></i></a>
+                <a href="#"><i class="fab fa-whatsapp hover:text-green-500"></i></a>
+                <a href="#"><i class="fab fa-youtube hover:text-red-600"></i></a>
+            </div>
+            <div class="hidden md:flex flex-col text-right text-sm font-bold">
+                <span>+7 (8352) 67-52-52</span>
+                <span>+7 (927) 997-12-42</span>
+            </div>
+            <button class="lg:hidden text-2xl">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 py-12 lg:py-20 flex flex-col lg:flex-row items-center overflow-hidden">
+
+        <div class="w-full lg:w-1/2 text-center lg:text-left order-2 lg:order-1 mt-8 lg:mt-0">
+            <h1 class="text-4xl md:text-6xl font-black leading-tight mb-6 uppercase">
+                Купите автомобиль <br>
+                <span class="text-black">дешевле на </span>
+                <span class="text-black">60% *</span>
+            </h1>
+            <p class="text-gray-700 text-lg md:text-xl mb-8 max-w-lg mx-auto lg:mx-0">
+                Привезем автомобиль под ключ со всеми документами.
+                Подбор автомобиля под любой запрос <span class="font-bold uppercase">бесплатно</span>
+            </p>
+            <button
+                class="bg-[#FF002E] hover:bg-red-700 text-white font-bold py-4 px-10 rounded-lg text-lg transition-all w-full md:w-auto shadow-lg">
+                Оставить заявку
+            </button>
+        </div>
+
+        <div class="w-full lg:w-1/2 order-1 lg:order-2 flex justify-center">
+            <div class="relative w-full max-w-2xl">
+                <img src="./src/images/Image.png" alt="Silver Jaguar" class="w-full h-auto drop-shadow-2xl">
+            </div>
+        </div>
+
+    </main>
+
+    <section class="bg-[#f3f4f6] py-16 px-4">
+        <div class="max-w-7xl mx-auto text-center">
+            <h2 class="text-3xl md:text-5xl font-black text-gray-900 mb-6 leading-tight max-w-4xl mx-auto uppercase ">
+                Поможем вам выгодно купить и привезти автомобиль в любую точку России
+            </h2>
+            <p class="text-gray-600 text-lg mb-10 max-w-2xl mx-auto">
+                Предлагаем Вам купить автомобиль дешевле и лучше, но за тот же бюджет
+            </p>
+            <div class="hidden md:block mb-12">
+                <button
+                    class="bg-[#ff002e] hover:bg-red-700 text-white font-bold py-4 px-12 rounded-lg text-lg transition-all shadow-md uppercase">
+                    Оставить заявку
+                </button>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                <div
+                    class="bg-white rounded-3xl p-8 shadow-sm flex flex-col md:items-start text-left relative overflow-hidden group-[]:">
+                    <h3 class="text-2xl font-black mb-4">С пробегом</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-6">
+                        Предлагаем купить автомобиль дешевле до 60%, от рыночной цены на Авито и Авто.ру
+                    </p>
+                    <div class="mt-auto md:absolute md:bottom-4 md:right-4 w-32 self-end md:self-auto">
+                        <img src="./src/images/key.png" alt="Car Key"
+                            class="w-full h-auto transform group-hover:scale-110 transition-transform">
+                    </div>
+                </div>
+
+                <div
+                    class="bg-white rounded-3xl p-8 shadow-sm flex flex-col md:items-start text-left relative overflow-hidden group">
+                    <h3 class="text-2xl font-black mb-4">Новые</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-6">
+                        Предлагаем Вам купить автомобиль дешевле до 60%, от рыночной цены на Авито и Авто.ру
+                    </p>
+                    <div class="mt-auto md:absolute md:bottom-4 md:right-4 w-40 self-end md:self-auto">
+                        <img src="./src/images/Switch.png" alt="Red Car"
+                            class="w-full h-auto transform group-hover:scale-105 transition-transform">
+                    </div>
+                </div>
+                <div
+                    class="bg-white rounded-3xl p-8 shadow-sm flex flex-col md:items-start text-left relative overflow-hidden group">
+                    <h3 class="text-2xl font-black mb-4 uppercase">Под ваш бюджет</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed mb-6">
+                        Предлагаем Вам купить автомобиль дешевле до 60%, от рыночной цены на Авито и Авто.ру
+                    </p>
+                    <div class="mt-auto md:absolute md:bottom-4 md:right-4 w-36 self-end md:self-auto">
+                        <img src="./src/images/coin.png" alt="Budget Graph"
+                            class="w-full h-auto transform group-hover:translate-y-[-5px] transition-transform">
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="mt-10 md:hidden">
+                <button class="bg-[#FF002E] w-full text-white font-bold py-5 rounded-xl text-lg uppercase">
+                    Оставить заявку
+                </button>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
